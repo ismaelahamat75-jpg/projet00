@@ -1,29 +1,472 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body>
-    <header>
-      <img
-        src="./ChatGPT Image 17 avr. 2026, 14_14_35.png"
-        width="100"
-        height="100"
-        alt="Logo"
-      />
-      <nav>
-        <ul>
-          <li><a href="#">Accueil</a></li>
-          <li><a href="#">A propos</a></li>
-          <li><a href="#">services</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ismaël Ahamat, CEO et Fondateur. Startup innovante en Afrique dans le digital, la technologie, la mobilité et l'exécution de projets à forte valeur ajoutée.">
+  <meta name="keywords" content="Ismaël Ahamat, CEO, Startup, Afrique, Technologie, Digital, Commerce, Mobilité, Innovation">
+  <meta name="author" content="Ismaël Ahamat">
+  <title>Ismaël Ahamat | CEO & Startup Founder</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Ambient Backgrounds -->
+  <div class="bg-ambient"></div>
+  <div class="bg-grid"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header-nav">
+    <div class="container">
+      <a href="#home" class="logo" id="nav-logo">
+        <span>Ahamat</span><span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu-list">
+        <a href="#home" class="nav-link active" id="link-home">Accueil</a>
+        <a href="#vision" class="nav-link" id="link-vision">Vision</a>
+        <a href="#ceo" class="nav-link" id="link-ceo">CEO</a>
+        <a href="#services" class="nav-link" id="link-services">Expertise</a>
+        <a href="#team" class="nav-link" id="link-team">Équipe</a>
+        <a href="#contact" class="nav-link" id="link-contact">Contact</a>
       </nav>
-    </header>
-    <main></main>
-    <footer></footer>
-    
-  </body>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary" id="btn-header-cta">
+          Rejoindre l'aventure
+        </a>
+        <button class="mobile-toggle" id="btn-mobile-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge-container">
+            <span class="hero-badge">Digital</span>
+            <span class="hero-badge">Business</span>
+            <span class="hero-badge">Mobilité</span>
+            <span class="hero-badge">Technologie</span>
+          </div>
+          <h1 class="hero-title">
+            Transformer les <span class="text-gradient-primary">idées</span> en <span class="text-gradient-secondary">résultats</span>
+          </h1>
+          <p class="hero-desc">
+            Je suis Ismaël Ahamat, CEO d’une startup portée par une super équipe de professionnels passionnés. Ensemble, nous développons et réalisons des projets innovants dans le digital, le business, la mobilité et les solutions technologiques.
+          </p>
+          <div class="hero-actions">
+            <a href="#vision" class="btn btn-gradient" id="btn-hero-vision">Découvrir notre Vision</a>
+            <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">Me Contacter</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual reveal">
+          <div class="visual-sphere-container">
+            <div class="visual-sphere"></div>
+            <div class="visual-ring"></div>
+            <div class="visual-ring-2"></div>
+            <div class="visual-floating-card v-card-1 glass-card">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" style="color: var(--accent-cyan);">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+              </svg>
+              <span>100% Impact</span>
+            </div>
+            <div class="visual-floating-card v-card-2 glass-card">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" style="color: var(--accent-pink);">
+                <path d="M3.55 18.54l1.41 1.41 1.79-1.8-1.41-1.41-1.79 1.8zM11 22.45h2V19.5h-2v2.95zM4 10.5H1v2h3v-2zm9-6.95h-2v2.95h2V3.55zm7.45 3.6-1.41-1.41-1.79 1.8 1.41 1.41 1.79-1.8zM19 10.5v2h3v-2h-3zm-8 4c-2.76 0-5 2.24-5 5h10c0-2.76-2.24-5-5-5zm-6-2.5h2v-3H7v3zm10 0h2v-3h-2v3z"/>
+              </svg>
+              <span>Innovation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISION SECTION -->
+    <section class="vision" id="vision">
+      <div class="container">
+        <div class="citation-block glass-card reveal">
+          <svg class="quote-icon" viewBox="0 0 24 24">
+            <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+          </svg>
+          <blockquote class="citation-text">
+            "Je crois profondément qu’une grande vision se construit avec une grande équipe."
+          </blockquote>
+          <cite class="citation-author">
+            Ismaël Ahamat
+            <span>CEO & Fondateur</span>
+          </cite>
+        </div>
+
+        <div class="section-title-wrapper reveal">
+          <span class="section-tag">Notre Vision</span>
+          <h2 class="section-title">Impacter le <span class="text-gradient-primary">Futur</span> de l'Afrique</h2>
+          <p class="section-title-desc">
+            Devenir une startup de référence en Afrique dans la création de solutions innovantes, le développement d’entreprises et l’exécution de projets à forte valeur ajoutée.
+          </p>
+        </div>
+
+        <div class="ambitions-grid">
+          <!-- Card 1 -->
+          <div class="ambition-card glass-card reveal">
+            <div class="ambition-icon-box">
+              <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 .364l-.707 .707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548 .547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+              </svg>
+            </div>
+            <h3>Créer</h3>
+            <p>Transformer des idées audacieuses en concepts viables et solutions de rupture pour nos marchés.</p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="ambition-card glass-card reveal">
+            <div class="ambition-icon-box">
+              <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3>Innover</h3>
+            <p>Repousser les limites technologiques et commerciales pour réinventer les usages et créer des opportunités.</p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="ambition-card glass-card reveal">
+            <div class="ambition-icon-box">
+              <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3>Exécuter</h3>
+            <p>Transformer nos visions avec rigueur, vélocité et excellence opérationnelle pour obtenir des résultats concrets.</p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="ambition-card glass-card reveal">
+            <div class="ambition-icon-box">
+              <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+              </svg>
+            </div>
+            <h3>Impacter</h3>
+            <p>Générer une valeur ajoutée forte et durable pour nos partenaires, nos clients et la société africaine.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CEO MESSAGE SECTION -->
+    <section class="ceo-message" id="ceo">
+      <div class="container ceo-grid">
+        <div class="ceo-image-wrapper reveal">
+          <div class="ceo-image-container">
+            <img src="assets/images/ceo_portrait.png" alt="Ismaël Ahamat, CEO et Fondateur" class="ceo-image" id="img-ceo">
+          </div>
+          <div class="ceo-image-frame"></div>
+        </div>
+
+        <div class="ceo-editorial reveal">
+          <span class="ceo-subtitle">Message du CEO</span>
+          <h2 class="ceo-heading">Piloter la Stratégie, <span class="text-gradient-primary">Inspirer</span> l'Innovation</h2>
+          <p class="ceo-text">
+            En tant que CEO, mon rôle est de piloter la stratégie, inspirer l’innovation et conduire notre startup vers l’excellence.
+          </p>
+          <p class="ceo-text">
+            Derrière chaque projet réalisé se trouve une super équipe de professionnels passionnés qui travaille chaque jour pour créer de la valeur, apporter des solutions concrètes et accompagner nos clients vers leur réussite.
+          </p>
+          <p class="ceo-text" style="font-weight: 500; color: var(--text-primary);">
+            Nous ne construisons pas seulement des services. Nous construisons des opportunités, des marques et l’avenir.
+          </p>
+          
+          <div class="ceo-signature-block">
+            <span class="ceo-name">Ismaël Ahamat</span>
+            <span class="ceo-title">CEO & Fondateur</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-title-wrapper reveal">
+          <span class="section-tag">Domaines d'Expertise</span>
+          <h2 class="section-title">Des Solutions <span class="text-gradient-secondary">Multi-sectorielles</span></h2>
+          <p class="section-title-desc">
+            Nous répondons aux enjeux de croissance et de transformation à travers des pôles d'activités synergiques et performants.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card glass-card reveal" id="service-digital">
+            <div class="service-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14" />
+              </svg>
+            </div>
+            <h3>Digital & Communication</h3>
+            <p>Conception d'identités de marque fortes, stratégies de communication à fort engagement, et campagnes de marketing de performance à l'ère numérique.</p>
+            <a href="#contact" class="service-link">
+              En savoir plus 
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card glass-card reveal" id="service-business">
+            <div class="service-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+              </svg>
+            </div>
+            <h3>Business & Commerce</h3>
+            <p>Accompagnement commercial, structuration de business models, analyse de marchés porteurs en Afrique, et accélération de la croissance de projets.</p>
+            <a href="#contact" class="service-link">
+              En savoir plus 
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card glass-card reveal" id="service-tech">
+            <div class="service-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+            </div>
+            <h3>Technologie & Développement</h3>
+            <p>Création d'applications web et mobiles d'excellence, infrastructures cloud sécurisées, et architectures de solutions sur mesure pour accélérer la productivité.</p>
+            <a href="#contact" class="service-link">
+              En savoir plus 
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card glass-card reveal" id="service-mobility">
+            <div class="service-icon">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+              </svg>
+            </div>
+            <h3>Mobilité & Solutions Innovantes</h3>
+            <p>Développement de concepts logistiques agiles, intégration de systèmes intelligents de mobilité urbaine et optimisation de réseaux de distribution.</p>
+            <a href="#contact" class="service-link">
+              En savoir plus 
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="team" id="team">
+      <div class="container team-layout">
+        <div class="team-desc-col reveal">
+          <span class="section-tag">Notre Force Humaine</span>
+          <h2 class="team-title">Le Capital Humain au Cœur de l'Action</h2>
+          <p class="team-desc">
+            Notre force réside dans notre capital humain. Je dirige une équipe multidisciplinaire expérimentée, composée de talents engagés dans les domaines du digital, de la communication, du commerce, de la technologie et du développement de projets.
+          </p>
+          
+          <div class="team-highlight-card">
+            <h4 class="team-highlight-title">Pôle Digital & Communication</h4>
+            <p class="team-highlight-desc">Créer une présence de marque impactante, piloter des stratégies de communication créatives et positionner nos projets au cœur des conversations d'aujourd'hui.</p>
+          </div>
+        </div>
+
+        <div class="team-tabs reveal" id="tabs-team-roles">
+          <!-- Tab Item 1 (Digital) -->
+          <div class="team-tab-item glass-card active" data-specialty="digital" id="tab-digital">
+            <span class="team-tab-number">01</span>
+            <div class="team-tab-content">
+              <h4>Digital & Communication</h4>
+              <p>Valoriser notre image de marque et optimiser l'engagement utilisateur.</p>
+            </div>
+          </div>
+
+          <!-- Tab Item 2 (Business) -->
+          <div class="team-tab-item glass-card" data-specialty="business" id="tab-business">
+            <span class="team-tab-number">02</span>
+            <div class="team-tab-content">
+              <h4>Commerce & Business</h4>
+              <p>Structurer la croissance commerciale et maximiser la pénétration de marché.</p>
+            </div>
+          </div>
+
+          <!-- Tab Item 3 (Technologie) -->
+          <div class="team-tab-item glass-card" data-specialty="technologie" id="tab-tech">
+            <span class="team-tab-number">03</span>
+            <div class="team-tab-content">
+              <h4>Technologie & Dev</h4>
+              <p>Concevoir et déployer des plateformes robustes et évolutives.</p>
+            </div>
+          </div>
+
+          <!-- Tab Item 4 (Projets) -->
+          <div class="team-tab-item glass-card" data-specialty="projets" id="tab-projects">
+            <span class="team-tab-number">04</span>
+            <div class="team-tab-content">
+              <h4>Développement de Projets</h4>
+              <p>Coordonner, exécuter et impacter grâce à un management agile rigoureux.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-title-wrapper reveal">
+          <span class="section-tag">Coopérer</span>
+          <h2 class="section-title">Créons de la <span class="text-gradient-primary">Valeur</span> Ensemble</h2>
+          <p class="section-title-desc">
+            Vous avez un projet innovant à développer en Afrique ou souhaitez collaborer avec notre équipe ? Écrivez-nous.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-col reveal">
+            <!-- Contact Info 1 -->
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Email Professionnel</h4>
+                <p>contact@ahamat-startup.com</p>
+              </div>
+            </div>
+
+            <!-- Contact Info 2 -->
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Siège Social</h4>
+                <p>N'Djaména, Tchad | Hub d'Innovation Afrique</p>
+              </div>
+            </div>
+
+            <!-- Contact Info 3 -->
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Ambition</h4>
+                <p>Créer – Innover – Exécuter – Impacter.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card glass-card reveal">
+            <!-- Form Element -->
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="name" class="form-label">Votre Nom *</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Ex: Jean Dupont" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Votre Email *</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="Ex: jean.dupont@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Votre Message *</label>
+                <textarea id="message" name="message" class="form-control" placeholder="Décrivez brièvement votre projet ou votre demande..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gradient" id="btn-submit-contact" style="width: 100%;">
+                Envoyer le Message
+              </button>
+            </form>
+
+            <!-- Success State -->
+            <div class="form-success-message" id="formSuccess">
+              <div class="success-icon-box">✓</div>
+              <h3>Message Envoyé !</h3>
+              <p>Merci, <span id="successUserName" style="font-weight: 600; color: var(--text-accent);"></span>. Votre message a bien été transmis. L'équipe d'Ismaël Ahamat vous contactera sous 24 à 48 heures.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col-brand">
+        <a href="#home" class="logo">
+          <span>Ahamat</span><span class="logo-dot"></span>
+        </a>
+        <p class="footer-desc">
+          Une startup africaine tournée vers l'avenir, développant des services à forte valeur ajoutée technologique, commerciale et digitale.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#vision">Notre Vision</a></li>
+          <li><a href="#ceo">Message du CEO</a></li>
+          <li><a href="#team">Notre Équipe</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Expertise</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Digital & Communication</a></li>
+          <li><a href="#services">Business & Commerce</a></li>
+          <li><a href="#services">Technologie & Projets</a></li>
+          <li><a href="#services">Solutions Mobiles</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copyright">
+        &copy; 2026 Ismaël Ahamat. Tous droits réservés.
+      </p>
+      <div class="footer-bottom-links">
+        <a href="#">Mentions Légales</a>
+        <a href="#">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="js/main.js"></script>
+</body>
 </html>
